@@ -38,7 +38,7 @@ How to Run
 3. Run the script using:
 
 ```bash
-python news_scraper.py
+news_scraper.py
 ```
 
 4. After running, you will see:
